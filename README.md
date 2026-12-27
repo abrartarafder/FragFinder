@@ -6,6 +6,12 @@ FragFinder is a browser-based fragrance scanner. Point your phone’s camera at 
 
 Two bottles can share a name and still smell different. FragFinder uses the concentration printed on the label to help you find the right edition and see what sets it apart.
 
+<p align="center">
+  <a href="demo.mov">
+    <img src="demo_img.jpg" width="300" alt="Watch the FragFinder demo. The preview shows the Dior Sauvage Eau de Toilette result, including fragrance notes, wear suggestions, and performance.">
+  </a>
+</p>
+
 > **A clear, readable label is essential.** FragFinder reads printed text. It cannot identify an unlabeled bottle by its shape, color, or logo alone.
 
 ## How to scan
