@@ -1,6 +1,6 @@
 # FragFinder
 
-**[Open FragFinder on GitHub Pages](https://abrartarafder.github.io/FragFinder/)**
+**[Open FragFinder on GitHub Pages](https://abrartarafder.github.io/FragFinder/)** · [Watch the 9-second demo (MOV)](demo.mov)
 
 FragFinder is a browser-based fragrance scanner. Point your phone’s camera at a perfume bottle or box to identify the fragrance, explore its notes, and find similar scents. The result appears on the same page, with no app to install or photo to upload.
 
